@@ -1,10 +1,10 @@
-# 互联网大厂面试准备 | Tech Interview Brief
+# Tech Interview Brief | 互联网大厂面试准备
 
 **面试前读懂公司和产品，再弄清这个岗位要你解决什么问题。**
 
 给公司名就能开始调研。加上岗位描述（JD），用一次模拟任务理解团队怎么工作。再加简历，得到十道按优先级排列的面试题，每题附考点、回答要点和追问。
 
-[27 类岗位指南](references/roles.md) · [产品岗完整案例](examples/retail.md) · [查看 Skill](SKILL.md) · [下载 ZIP](https://github.com/madelyn-ziyi-zhang/ai-pm-interview/archive/refs/heads/main.zip)
+[27 类岗位指南](references/roles.md) · [产品岗完整案例](examples/retail.md) · [查看 Skill](SKILL.md) · [下载 ZIP](https://github.com/madelyn-ziyi-zhang/tech-interview-brief/archive/refs/heads/main.zip)
 
 ## 同一场大促，面试官会怎么问？
 
@@ -36,16 +36,16 @@
 
 ## 在 Codex 中使用
 
-沿用原调用名以兼容已有安装。下载并解压仓库，把包含 SKILL.md 的目录命名为 ai-pm-interview，放入项目的 .agents/skills/ 下。也可以在项目根目录运行：
+下载并解压仓库，把包含 SKILL.md 的目录命名为 tech-interview-brief，放入项目的 .agents/skills/ 下。也可以在项目根目录运行：
 
 ```bash
-git clone https://github.com/madelyn-ziyi-zhang/ai-pm-interview.git .agents/skills/ai-pm-interview
+git clone https://github.com/madelyn-ziyi-zhang/tech-interview-brief.git .agents/skills/tech-interview-brief
 ```
 
 在对话里附上脱敏简历和岗位截图或正文，然后发送：
 
 ```text
-用 $ai-pm-interview 帮我准备业务一面。重点检查我对项目的实际贡献，
+用 $tech-interview-brief 帮我准备业务一面。重点检查我对项目的实际贡献，
 模拟一个最可能的岗位任务，并给出十道按优先级排序的问题。
 ```
 
