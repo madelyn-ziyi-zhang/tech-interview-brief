@@ -1,4 +1,4 @@
 interface:
-  display_name: "面试前读懂公司和产品"
-  short_description: "查清谁在用、谁付费、为什么选它，用一个业务场景讲出产品判断"
-  default_prompt: "用 $ai-pm-interview 调研目标公司和产品，给我一个五分钟体验任务和一段面试口述稿。"
+  display_name: "互联网大厂面试 · 公司与岗位研究"
+  short_description: "读懂公司和业务，按目标岗位模拟实际工作，结合简历准备十道面试题"
+  default_prompt: "用 $ai-pm-interview 根据目标公司和 JD，分析业务与岗位，模拟一次实际任务，再结合我的经历给出十道面试题。"
