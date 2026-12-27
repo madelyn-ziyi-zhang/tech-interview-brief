@@ -1,5 +1,5 @@
 ---
-name: ai-pm-interview
+name: tech-interview-brief
 description: 互联网大厂全岗位面试准备。面试前调研公司、产品和业务线，按 JD 与职级模拟工作任务，对照简历预测十道专业面试题。适用于研发、算法、数据、产品、设计、运营、销售、战略、职能及交叉岗位。Use for pre-interview company research and role-specific interview prep across tech companies.
 ---
 
