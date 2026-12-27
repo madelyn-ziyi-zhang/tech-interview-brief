@@ -1,4 +1,4 @@
 interface:
-  display_name: "互联网大厂面试 · 公司与岗位研究"
+  display_name: "Tech Interview Brief · 互联网大厂面试准备"
   short_description: "读懂公司和业务，按目标岗位模拟实际工作，结合简历准备十道面试题"
-  default_prompt: "用 $ai-pm-interview 根据目标公司和 JD，分析业务与岗位，模拟一次实际任务，再结合我的经历给出十道面试题。"
+  default_prompt: "用 $tech-interview-brief 根据目标公司和 JD，分析业务与岗位，模拟一次实际任务，再结合我的经历给出十道面试题。"
